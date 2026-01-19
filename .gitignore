@@ -1,0 +1,16 @@
+# Dependencies
+node_modules
+__pycache__
+.venv
+venv
+
+# Environment
+.env
+.env.local
+
+# Build
+dist
+build
+
+# Misc
+.DS_Store
