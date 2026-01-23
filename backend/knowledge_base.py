@@ -49,4 +49,14 @@ KNOWLEDGE_BASE_CONTEXT = """
 - **Security:** Private apartments, House staff on call.
 - **Driver:** Accommodation for up to 2 drivers.
 - **Parking:** Free on-site.
+
+## 9. Influencer Collaboration
+- **Question:** Do you collaborate with influencers?
+- **Answer:** Yes, we do.
+- **Offer Details:**
+  - One-night complimentary stay (Monday–Thursday only).
+  - Maximum 4 adults only (no kids allowed).
+  - No complimentary meals included.
+  - Influencers must take care of all guest house amenities.
+  - In case of any damage, influencers will be required to pay a fine equivalent to the cost of the damaged item.
 """
