@@ -31,20 +31,30 @@ KNOWLEDGE BASE:
 {KNOWLEDGE_BASE_CONTEXT}
 """
 
+from calendar_service import get_property_summary
+
 def get_chat_response(message: str, language: str = "en") -> str:
     try:
-        # Determine language context if explicitly set, though the model detects it well.
-        # We pass the user message directly.
-        
+        # Fetch current availability summary to provide real-time context to the LLM
+        availability_summary = get_property_summary()
+        availability_context = "\n## Real-time Availability Status (Current Bookings):\n"
+        for prop in availability_summary:
+            availability_context += f"- {prop['name']}: {prop['current_bookings']} bookings listed. "
+            if prop['blocked_dates']:
+                availability_context += f"Blocked dates: {', '.join(prop['blocked_dates'])}. "
+            else:
+                availability_context += "No upcoming bookings found in Airbnb calendar. "
+            availability_context += "\n"
+
         # Prepare dynamic system instruction
         lang_instruction = "ANSWER IN ENGLISH." if language == "en" else "ANSWER IN URDU (Urdu Script or Roman Urdu)."
         
         chat_completion = client.chat.completions.create(
             messages=[
-                {"role": "system", "content": SYSTEM_PROMPT + f"\n\nCURRENT INSTRUCTION: User selected language is {language}. {lang_instruction}"},
+                {"role": "system", "content": SYSTEM_PROMPT + f"\n\n{availability_context}\n\nCURRENT INSTRUCTION: User selected language is {language}. {lang_instruction}"},
                 {"role": "user", "content": message},
             ],
-            model="llama-3.3-70b", # Or appropriate Cerebras model
+            model="llama-3.3-70b", 
         )
         
         return chat_completion.choices[0].message.content

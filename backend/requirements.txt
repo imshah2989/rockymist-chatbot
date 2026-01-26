@@ -3,3 +3,5 @@ uvicorn
 cerebras-cloud-sdk
 python-dotenv
 pydantic
+icalendar
+requests

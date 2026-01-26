@@ -59,4 +59,12 @@ KNOWLEDGE_BASE_CONTEXT = """
   - No complimentary meals included.
   - Influencers must take care of all guest house amenities.
   - In case of any damage, influencers will be required to pay a fine equivalent to the cost of the damaged item.
+
+## 10. Real-time Availability & Booking
+- **Sync:** Our chatbot is directly synced with our **Airbnb calendars**.
+- **Checking:** You can ask the chatbot if specific dates are available for the Penthouse, Family Suite, or Executive Suite.
+- **Booking Process:** 
+  1. Check availability with the chatbot.
+  2. To confirm your booking, contact us on **WhatsApp: 0311 9177637**.
+  3. Or book directly via the Airbnb links provided by the chatbot.
 """
