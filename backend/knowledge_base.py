@@ -40,9 +40,12 @@ KNOWLEDGE_BASE_CONTEXT = """
 
 ## 7. Apartments & Pricing
 - **Penthouse Dream (4-Bed):** Capacity 12. Price: PKR 45,000 (Discounted: 35,000).
+  - Airbnb Link: https://www.airbnb.com/rooms/959398003496496444
 - **Extra Mattresses:** We provide 4 extra mattresses in the penthouse. For more information, contact us on WhatsApp at 0311 9177637.
 - **Family Suite (3-Bed):** Capacity 9. Price: PKR 32,000 (Discounted: 22,000).
+  - Airbnb Link: https://www.airbnb.com/rooms/961513519631246657
 - **Executive Suite (1-Bed):** Capacity 2 Adults + 2 Kids. Price: PKR 16,000 (Discounted: 10,000).
+  - Airbnb Link: https://www.airbnb.com/rooms/961532556480626263
 - **Elegance I & II:** Rates to be confirmed.
 
 ## 8. Safety & Transport
